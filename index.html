@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="Sahasra Parayana Yagnam - Raja Rajeshwari Sampradaya Pathashala Sacred Chanting Portal & Zoom Live Monitor">
+  <title>Sahasra Parayana Yagnam | Raja Rajeshwari Sampradaya Pathashala</title>
+  
+  <!-- Google Fonts for Sacred Traditional & Modern Aesthetics -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;600;700;800;900&family=Marcellus&family=Noto+Serif+Devanagari:wght@400;600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css?v=vedic-heritage-v5">
+  <style>
+    /* Critical Baseline Styles to Guarantee Immediate Rendering */
+    html, body {
+      background-color: #0E0502 !important;
+      color: #FFFDF8 !important;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .app-header-logo-large {
+      width: 78px !important;
+      height: 78px !important;
+      max-width: 78px !important;
+      max-height: 78px !important;
+      border-radius: 50% !important;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Sacred Torana & Vedic Mangala Invocation Ribbon -->
+  <div class="vedic-torana-ribbon">
+    <div class="torana-motif-wrap">
+      <span class="torana-flower">🌸</span>
+      <span class="torana-leaf">🍃</span>
+      <span class="torana-diya">🪔</span>
+      <span class="torana-om">ॐ</span>
+      <span class="torana-diya">🪔</span>
+      <span class="torana-leaf">🍃</span>
+      <span class="torana-flower">🌸</span>
+    </div>
+    <div class="torana-sanskrit-mantra">
+      ॥ श्री गणेशाय नमः • श्री सरस्वत्यै नमः • श्री गुरुभ्यो नमः • श्री राजराजेश्वर्यै नमः ॥
+    </div>
+    <div class="torana-motif-wrap">
+      <span class="torana-flower">🌸</span>
+      <span class="torana-leaf">🍃</span>
+      <span class="torana-diya">🪔</span>
+      <span class="torana-om">ॐ</span>
+      <span class="torana-diya">🪔</span>
+      <span class="torana-leaf">🍃</span>
+      <span class="torana-flower">🌸</span>
+    </div>
+  </div>
+
+  <!-- Top Sacred Banner & Header -->
+  <header class="app-header header-centered-grand" id="appHeader">
+    <div class="header-inner header-inner-centered">
+      
+      <!-- Grand Centered Brand & Logo -->
+      <div class="brand-group brand-centered">
+        <div class="brand-logo-altar-row">
+          <span class="temple-deepam-glow left-deepam" title="Sacred Deepam">🪔</span>
+          <div class="sacred-symbol app-logo-wrap-large" id="appLogoEmblem" title="Sri Raja Rajeshwari Pathasala">
+            <img src="logo.png" alt="Sri Raja Rajeshwari Pathasala" class="app-header-logo-large" style="width: 78px; height: 78px; max-width: 78px; max-height: 78px; object-fit: cover; border-radius: 50%;">
+          </div>
+          <span class="temple-deepam-glow right-deepam" title="Sacred Deepam">🪔</span>
+        </div>
+        <div class="brand-text brand-text-centered">
+          <h1 class="brand-title brand-title-grand">
+            SAHASRA PARAYANA YAGNAM
+            <span class="hindi-tag-grand">॥ सहस्र पारायण महायज्ञम् ॥</span>
+          </h1>
+          <p class="brand-subtitle brand-subtitle-grand">
+            RAJA RAJESHWARI SAMPRADAYA PATHASHALA
+            <span class="hindi-subtag-grand">॥ श्री राजराजेश्वरी सम्प्रदाय पाठशाला ॥</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Header Floating Corner Controls (Profile & Live Zoom Indicator ONLY) -->
+      <div class="header-corner-controls">
+        
+        <!-- Live Zoom Indicator (Strictly ONLY shown when session is LIVE) -->
+        <a href="https://zoom.us/j/84210810810" target="_blank" rel="noopener" class="zoom-active-pill zoom-live-header-badge" id="zoomActivePill" title="Live Zoom Parayana Session Active - Click to Join" style="display: none;">
+          <span class="pulse-red-dot"></span>
+          <span class="pill-text">🔴 LIVE ZOOM NOW</span>
+        </a>
+
+        <!-- Student Profile Widget -->
+        <div class="student-profile-widget" id="studentProfileWidget" style="display: none;">
+          <div class="student-avatar" id="headerStudentAvatar">RR</div>
+          <div class="student-info-mini">
+            <span class="student-name-mini" id="headerStudentName">Chanter</span>
+            <span class="student-badge-mini" id="headerStudentRoll">Gotra</span>
+          </div>
+          <button id="studentMenuBtn" class="menu-trigger-btn" aria-label="Open Student Menu">▾</button>
+          
+          <!-- Dropdown Menu -->
+          <div class="profile-dropdown" id="profileDropdown">
+            <div class="dropdown-header">
+              <strong id="dropdownFullName">Chanter Name</strong>
+              <small id="dropdownEmailOrPhone">WhatsApp / Mobile</small>
+              <div class="institution-pill" id="dropdownInstitution">Raja Rajeshwari Sampradaya Pathashala</div>
+              <div class="host-badge-tag" id="dropdownHostBadge" style="display: none;">👑 Host / Admin Unlocked</div>
+            </div>
+            <hr class="dropdown-divider">
+            <button class="dropdown-item" id="openZoomSubmitFromMenuBtn">⚡ 1-Tap Zoom Count Submit</button>
+            <button class="dropdown-item" id="openHostAdminUnlockBtn">👑 Host / Admin Mode (Enter PIN)</button>
+            <button class="dropdown-item" id="openZoomLinkEditorBtn" style="display: none;">⚙️ Change Zoom Meeting Link</button>
+            <button class="dropdown-item" id="openRosterModalBtn">📋 58 Chanters Roster & Excel</button>
+            <button class="dropdown-item" id="openCertificateFromMenuBtn">📜 My Purnahuti Certificate</button>
+            <button class="dropdown-item text-danger" id="logoutBtn">🚪 Exit Chanter Session</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 Primary Parayana Modes Selector (Tamra Patra Inscription Plaques) -->
+    <nav class="main-navigation" id="mainNavigation" style="display: none;">
+      
+      <!-- Tier 1: The 2 Primary Choices -->
+      <div class="primary-mode-bar">
+        <button class="primary-mode-btn active" id="btnModeIndividual" data-mode="individual">
+          <span class="mode-num-vedic">१</span>
+          <span class="mode-icon">📿</span>
+          <div class="mode-text">
+            <span class="mode-sanskrit-badge">॥ स्वाध्यायः ॥</span>
+            <strong>INDIVIDUAL PARAYANA (स्व-पारायणम्)</strong>
+            <small>Personal Gayatri Japam • Home Sādhanā • 108 Rudraksha Beads</small>
+          </div>
+        </button>
+
+        <button class="primary-mode-btn" id="btnModeGroup" data-mode="group">
+          <span class="mode-num-vedic">२</span>
+          <span class="mode-icon">🎙️</span>
+          <div class="mode-text">
+            <span class="mode-sanskrit-badge">॥ समष्टि पारायणम् ॥</span>
+            <strong>GROUP PARAYANAM (ZOOM SESSION)</strong>
+            <small>Live Weekend Sessions • Lead Chanters Rota • Shiva-Vishnu & Devi Stotras</small>
+          </div>
+        </button>
+      </div>
+
+      <!-- Tier 2: Sub-options for Option 1: Individual Parayana (ONLY Personal Shloka Gayatri Japam) -->
+      <div class="sub-mode-track" id="subTrackIndividual">
+        <button class="nav-tab active" data-view="counterView">
+          <span class="tab-icon">📿</span>
+          <span class="tab-label">Japa Bead Counter (Gayatri Mantra)</span>
+        </button>
+        <button class="nav-tab" data-view="quickSubmitView">
+          <span class="tab-icon">⚡</span>
+          <span class="tab-label">1-Tap Daily Gayatri Submit</span>
+        </button>
+        <button class="nav-tab" data-view="certificateView">
+          <span class="tab-icon">🎖️</span>
+          <span class="tab-label">Purnahuti Certificate</span>
+        </button>
+      </div>
+
+      <!-- Tier 2: Sub-options for Option 2: Group Parayanam (Zoom Session) -->
+      <div class="sub-mode-track" id="subTrackGroup" style="display: none;">
+        <button class="nav-tab active" data-view="groupSignupsView">
+          <span class="tab-icon">🎙️</span>
+          <span class="tab-label">Weekend Lead Chanters Rota & Zoom</span>
+        </button>
+        <button class="nav-tab" data-view="scripturesView">
+          <span class="tab-icon">📖</span>
+          <span class="tab-label">Group Session Stotras & Texts</span>
+        </button>
+        <button class="nav-tab" data-view="cohortView">
+          <span class="tab-icon">🔥</span>
+          <span class="tab-label">Collective Yagnam (40K+)</span>
+        </button>
+        <!-- Protected Host Tab: ONLY visible when Host/Admin is unlocked -->
+        <button class="nav-tab host-only-tab" id="zoomHostNavTab" data-view="zoomHostView" style="display: none;">
+          <span class="tab-icon">🖥️</span>
+          <span class="tab-label">Zoom Host Command Center 👑</span>
+        </button>
+      </div>
+
+    </nav>
+
+    <!-- Jagadgurus' Mandate Banner -->
+    <div class="mandate-ribbon" id="mandateRibbon">
+      <span class="ribbon-icon">🕉️</span>
+      <span class="ribbon-text">
+        <strong>Following the Jagadgurus’ mandate:</strong> <em>Adhyayana • Anuṣṭhāna • Avagāhana</em> &nbsp;|&nbsp; 
+        <span>One Saṅkalpam • One Anuṣṭhānam • At least 1,000 Offerings</span>
+      </span>
+    </div>
+  </header>
+
+  <!-- Main App Container -->
+  <main class="app-main" id="appMain">
+
+    <!-- ============================================== -->
+    <!-- 1. STUDENT AUTHENTICATION / ACCESS GATE VIEW -->
+    <!-- ============================================== -->
+    <section class="auth-gateway-container" id="authGatewayView">
+      <div class="auth-card">
+        <div class="auth-header">
+          <div class="sacred-crest auth-logo-wrap">
+            <img src="logo.png" alt="Sri Raja Rajeshwari Pathasala" class="auth-gate-logo-img">
+          </div>
+          <h2 class="auth-title">Sahasra Parayana Yagnam</h2>
+          <p class="auth-pathashala-tag">Raja Rajeshwari Sampradaya Pathashala</p>
+          <p class="auth-desc">Welcome to the sacred home chanting portal for <strong>Event Purnahuti Sankalpam</strong>. Sign in with your registered <strong>WhatsApp Phone Number</strong> or <strong>Gmail</strong>.</p>
+          
+          <div class="roster-notice">
+            <span class="notice-badge">ℹ️ 53 Enrolled Chanters</span>
+            <span>Pre-loaded from RR Individual Home Chanting Sheet</span>
+          </div>
+        </div>
+
+        <!-- Auth Method Selector Tabs -->
+        <div class="auth-tabs">
+          <button class="auth-tab-btn active" id="tabMobileAuth">
+            <span>📱 WhatsApp / Mobile Login</span>
+          </button>
+          <button class="auth-tab-btn" id="tabGmailAuth">
+            <span>✉️ Gmail / Google Login</span>
+          </button>
+        </div>
+
+        <!-- FORM 1: Mobile Auth Form -->
+        <form id="mobileAuthForm" class="auth-form active">
+          <!-- Step 1: Enter Mobile -->
+          <div id="mobileStep1">
+            <div class="form-group">
+              <label for="mobileCountryCode">WhatsApp / Phone Number</label>
+              <div class="phone-input-wrap">
+                <select id="mobileCountryCode" class="phone-code-select">
+                  <option value="+91">🇮🇳 +91 (IN)</option>
+                  <option value="+1">🇺🇸 +1 (US)</option>
+                  <option value="+44">🇬🇧 +44 (UK)</option>
+                  <option value="+971">🇦🇪 +971 (UAE)</option>
+                </select>
+                <input type="tel" id="studentMobileInput" class="form-control" placeholder="10-digit WhatsApp number" maxlength="12" required autocomplete="tel">
+              </div>
+              <small class="field-hint">e.g. 9727959925 or 9908799850 (Matches registered Pathashala sheet)</small>
+            </div>
+
+            <button type="submit" class="btn-primary-sacred w-100" id="sendOtpBtn">
+              <span>Enter Sahasra Parayana Portal</span>
+              <span class="btn-arrow">→</span>
+            </button>
+          </div>
+
+          <!-- Step 2: Enter OTP (Optional verification) -->
+          <div id="mobileStep2" style="display: none;">
+            <div class="otp-banner">
+              <span>WhatsApp / Mobile verified: <strong id="displayOtpPhone">+91 **********</strong></span>
+              <button type="button" class="btn-link" id="changeMobileBtn">Change</button>
+            </div>
+
+            <div class="form-group">
+              <label for="otpCodeInput">Enter 6-Digit Verification Code</label>
+              <div class="otp-input-group">
+                <input type="text" id="otpCodeInput" class="form-control text-center font-mono otp-box" placeholder="• • • • • •" maxlength="6" autocomplete="one-time-code">
+              </div>
+              <div class="otp-auto-fill-hint">
+                <span>Demo Code: <strong id="simulatedOtpCode" class="highlight-code">108108</strong></span>
+                <button type="button" class="btn-link" id="autoFillOtpBtn">Auto-fill</button>
+              </div>
+            </div>
+
+            <button type="button" class="btn-primary-sacred w-100" id="verifyOtpBtn">
+              <span>Verify & Enter Yagnam</span>
+              <span class="btn-arrow">✓</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- FORM 2: Gmail Auth Form -->
+        <form id="gmailAuthForm" class="auth-form" style="display: none;">
+          <div class="form-group">
+            <label for="studentGmailInput">Chanter Email / Name</label>
+            <div class="input-with-icon">
+              <span class="input-icon">✉️</span>
+              <input type="text" id="studentGmailInput" class="form-control" placeholder="siva.pochimcherla@gmail.com or Siva" required autocomplete="email">
+            </div>
+            <small class="field-hint">Use your name or registered email</small>
+          </div>
+
+          <button type="submit" class="btn-primary-sacred w-100" id="gmailLoginBtn">
+            <span class="google-g-icon">G</span>
+            <span>Sign In to Pathashala Portal</span>
+          </button>
+        </form>
+
+        <!-- New Student Self-Registration Trigger -->
+        <div class="auth-new-student-action">
+          <button type="button" class="btn-link-enroll" id="openNewStudentEnrollBtn">
+            ✨ New Student? <strong>Register as Enrolled Chanter ➔</strong>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- 2. SACRED JAPA & PARAYANA COUNTER VIEW -->
+    <!-- ============================================== -->
+    <section class="app-view" id="counterView" style="display: none;">
+      
+      <!-- Current Scripture / Chanting Sankalpa Header -->
+      <div class="counter-header-bar">
+        <div class="sankalpa-selector-card">
+          <div class="selector-icon">🕉️</div>
+          <div class="selector-details">
+            <div class="selector-label">ACTIVE CHANTING TOPIC</div>
+            <div class="selector-active-title" id="activeChantTitle">Personal Shloka Gayatri Japam</div>
+            <div class="selector-desc" id="activeChantDesc">Raja Rajeshwari Sampradaya Pathashala | Pledged: 1,001 • Completed: 10</div>
+          </div>
+          <button class="btn-secondary-outline btn-sm" id="switchScriptureBtn">Switch Topic ▾</button>
+        </div>
+
+        <button class="zen-mode-btn" id="toggleZenModeBtn" title="Enter Fullscreen Meditation View">
+          <span>🧘 Zen Mode</span>
+        </button>
+      </div>
+
+      <!-- Large Prominent Live Zoom Meeting Callout Card (Student Authenticated) -->
+      <div class="live-zoom-callout-card" id="liveZoomCalloutCard">
+        <div class="zoom-callout-left">
+          <div class="zoom-live-badge-row">
+            <span class="zoom-live-tag"><span class="pulse-red-dot"></span> LIVE ZOOM PARAYANA</span>
+            <span class="zoom-schedule-badge" id="zoomCalloutSchedule">Sat & Sun 8:00 PM – 9:00 PM IST</span>
+          </div>
+          <h3 class="zoom-callout-title">🔱 Śiva–Viṣṇu & 🌺 Devī Sahasra Pārāyaṇa</h3>
+          <p class="zoom-callout-sub">3 Lead Chanters on UNMUTE • All other chanters chant along on MUTE.</p>
+        </div>
+        <a href="https://zoom.us/j/84210810810" target="_blank" rel="noopener" class="btn-join-zoom-large" id="mainJoinZoomBtn" title="Click to Join Live Zoom Session">
+          <span class="zoom-cam-big-icon">📹</span>
+          <div class="zoom-btn-content">
+            <strong class="zoom-btn-title">JOIN LIVE ZOOM SESSION</strong>
+            <small class="zoom-btn-sub">Click to Enter Pathashala Zoom Room</small>
+          </div>
+          <span class="zoom-arrow-big">→</span>
+        </a>
+      </div>
+
+      <div class="counter-layout-grid">
+        
+        <!-- Left: Giant Sacred Bead & Mala Ring -->
+        <div class="counter-center-panel">
+          
+          <div class="sacred-orb-container">
+            <svg class="mala-ring-svg" viewBox="0 0 340 340" id="malaRingSvg">
+              <circle class="ring-bg" cx="170" cy="170" r="148" />
+              <circle class="ring-progress" id="ringProgressCircle" cx="170" cy="170" r="148" />
+              <g id="malaBeadsGroup"></g>
+            </svg>
+
+            <!-- Center Tap Bead / Button -->
+            <button class="sacred-tap-orb" id="sacredTapOrb" aria-label="Tap to Chant (+1)">
+              <div class="orb-inner-glow"></div>
+              <div class="orb-content">
+                <span class="orb-label">TAP TO CHANT</span>
+                <span class="orb-count" id="currentCountDisplay">0</span>
+                <span class="orb-target-text" id="orbTargetText">Pledged: 1,000</span>
+              </div>
+              <div class="ripple-wave" id="orbRippleWave"></div>
+            </button>
+          </div>
+
+          <!-- Quick Tap Controls -->
+          <div class="quick-counter-controls">
+            <button class="quick-btn undo-btn" id="countMinusBtn" title="Undo 1 Count (-1)" aria-label="Subtract 1">
+              <span>-1</span>
+            </button>
+            <button class="quick-btn add-btn primary-add" id="countPlus1Btn" title="Add 1 Count (+1)" aria-label="Add 1">
+              <span>+1</span>
+            </button>
+            <button class="quick-btn add-btn" id="countPlus10Btn" title="Add 10 Counts (+10)" aria-label="Add 10">
+              <span>+10</span>
+            </button>
+            <button class="quick-btn add-btn mala-btn" id="countPlus108Btn" title="Add 1 Full Mala (+108)" aria-label="Add 108">
+              <span>+108 (1 Mala)</span>
+            </button>
+            <button class="quick-btn reset-btn" id="resetCurrentCountBtn" title="Reset Current Session" aria-label="Reset Count">
+              <span>↺ Reset</span>
+            </button>
+          </div>
+
+          <!-- Metronome / Auto-Pacing Mode -->
+          <div class="auto-pace-panel">
+            <div class="auto-pace-header">
+              <span class="pace-icon">⏱️</span>
+              <span class="pace-title">Auto-Chanting Metronome (Pacer)</span>
+              <label class="switch">
+                <input type="checkbox" id="autoPaceToggle">
+                <span class="slider round"></span>
+              </label>
+            </div>
+            <div class="auto-pace-controls" id="autoPaceControls" style="display: none;">
+              <label for="autoPaceBpm">Speed: <strong id="bpmValue">30</strong> Chants/Min</label>
+              <input type="range" id="autoPaceBpm" min="10" max="90" value="30" step="5" class="range-slider">
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Real-time Stats & Target Sankalpa Card -->
+        <div class="counter-side-panel">
+          
+          <!-- Mala Summary Card -->
+          <div class="stats-card-sacred">
+            <h3 class="card-title">📿 Section Chanting Progress</h3>
+            <div class="mala-stats-row">
+              <div class="mala-stat-box">
+                <span class="stat-number gold" id="completedMalasCount">0</span>
+                <span class="stat-label">Full Malas (108s)</span>
+              </div>
+              <div class="mala-stat-box">
+                <span class="stat-number saffron" id="currentBeadCount">0 / 108</span>
+                <span class="stat-label">Current Bead</span>
+              </div>
+              <div class="mala-stat-box">
+                <span class="stat-number emerald" id="todayTotalCount">0</span>
+                <span class="stat-label">Topic Completed</span>
+              </div>
+            </div>
+
+            <!-- Target Goal Progress Bar -->
+            <div class="target-progress-wrapper">
+              <div class="progress-info-row">
+                <span class="progress-title">Your Individual Pledge</span>
+                <span class="progress-pct" id="targetPercent">0%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" id="targetProgressFill" style="width: 0%;"></div>
+              </div>
+              <div class="progress-meta">
+                <span id="targetRemainingText">Calculating remaining...</span>
+                <button class="btn-link" id="editTargetGoalBtn">Edit Pledge</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Current Shloka Verse Navigator -->
+          <div class="verse-tracker-card" id="verseTrackerCard">
+            <div class="verse-header">
+              <span class="verse-label" id="currentVerseLabel">Gayatri Maha Mantra</span>
+              <div class="verse-nav-btns">
+                <button class="verse-btn" id="prevVerseBtn" title="Previous Verse">◀</button>
+                <button class="verse-btn" id="nextVerseBtn" title="Next Verse">▶</button>
+              </div>
+            </div>
+            
+            <div class="verse-body">
+              <div class="verse-sanskrit" id="verseSanskritText">
+                ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात्॥
+              </div>
+              <div class="verse-translit" id="verseTranslitText">
+                Oṁ bhūr bhuvaḥ svaḥ | tat savitur vareṇyaṁ bhargo devasya dhīmahi | dhiyo yo naḥ pracodayāt ||
+              </div>
+              <div class="verse-meaning" id="verseMeaningText">
+                We meditate on the divine Sun, Creator of the universe. May He inspire our intellect toward truth and righteousness.
+              </div>
+            </div>
+          </div>
+
+          <!-- Audio Volume Controls -->
+          <div class="audio-control-card">
+            <div class="sound-slider-group">
+              <span class="slider-icon">🔔 Temple Bell</span>
+              <input type="range" id="bellVolumeSlider" min="0" max="1" step="0.1" value="0.7" class="range-slider">
+            </div>
+            <div class="sound-slider-group">
+              <span class="slider-icon">🪕 Tanpura Drone</span>
+              <input type="range" id="tanpuraVolumeSlider" min="0" max="1" step="0.1" value="0.4" class="range-slider">
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- 3. 1-TAP ZOOM CHANTER SUBMIT VIEW -->
+    <!-- ============================================== -->
+    <section class="app-view" id="quickSubmitView" style="display: none;">
+      <div class="view-header">
+        <div>
+          <h2 class="view-title">⚡ 1-Tap Zoom Session Chanting Submit</h2>
+          <p class="view-subtitle">Record your session count in 5 seconds with automatic anti-duplication guard.</p>
+        </div>
+      </div>
+
+      <div class="quick-submit-layout">
+        <div class="quick-submit-card">
+          <div class="submit-card-header">
+            <div class="chanter-identity-box">
+              <span class="identity-badge">CHANTER PROFILE</span>
+              <h3 id="quickSubmitChanterName">Siva Pochimcherla</h3>
+              <div class="identity-gotra" id="quickSubmitChanterGotra">Gotra: Koundinyasa (Purnahuti Sankalpam)</div>
+            </div>
+          </div>
+
+          <div class="section-entry-table-wrap">
+            <table class="section-entry-table">
+              <thead>
+                <tr>
+                  <th>Chanting Topic</th>
+                  <th>Your Pledge</th>
+                  <th>Completed</th>
+                  <th>Remaining</th>
+                  <th>Add Today's Zoom Count</th>
+                </tr>
+              </thead>
+              <tbody id="quickSubmitTableBody">
+                <!-- Injected dynamically -->
+              </tbody>
+            </table>
+          </div>
+
+          <div class="quick-submit-footer">
+            <button class="btn-primary-sacred w-100" id="btnSubmitAllZoomCounts">
+              <span>✅ Submit Today's Chanting Counts (No Duplicates)</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- 3B. WEEKEND GROUP SIGNUPS & LEAD CHANTERS VIEW -->
+    <!-- ============================================== -->
+    <section class="app-view" id="groupSignupsView" style="display: none;">
+      <div class="view-header">
+        <div>
+          <h2 class="view-title">🎙️ Weekend Group Parayana Signups (Lead Chanters)</h2>
+          <p class="view-subtitle">Two 30-minute sections each day • 3 Designated Lead Chanters on UNMUTE • All others on MUTE.</p>
+        </div>
+      </div>
+
+      <!-- Sacred Rules Alert Banner -->
+      <div class="group-rules-card">
+        <div class="rules-card-icon">📌</div>
+        <div class="rules-card-content">
+          <h4>GROUP SIGNUP & PARTICIPATION RULES</h4>
+          <ul>
+            <li><strong>Chanter 1 is reserved for TAs</strong> who lead the Parayana session.</li>
+            <li><strong>Chanter 2 & Chanter 3</strong> are eligible <em>ONLY</em> for students who have completed at least one full Track with <span class="dark-green-tag">Dark Green</span>.</li>
+            <li>Those who have not completed Track 1 with Dark Green cannot be Lead Chanters; they join on <strong>MUTE</strong> and chant along.</li>
+            <li><strong>Pledge Goal:</strong> Minimum 1,000 offerings per section offered at <strong>Kārttika Pūrṇāhuti</strong> (Saturdays) & <strong>Navarātri Pūrṇāhuti</strong> (Sundays).</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Weekend Schedule & Slot Grid -->
+      <div class="group-signups-grid" id="groupSignupsGrid">
+        <!-- Injected dynamically by group_signups.js -->
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- 4. ZOOM HOST COMMAND CENTER & SCREEN-SHARE VIEW -->
+    <!-- ============================================== -->
+    <section class="app-view" id="zoomHostView" style="display: none;">
+      
+      <!-- Host Command Center Header -->
+      <div class="zoom-host-hero">
+        <div class="zoom-hero-left">
+          <span class="zoom-badge-red">🔴 ZOOM LIVE COMMAND CENTER</span>
+          <h2 class="zoom-hero-title">Raja Rajeshwari Sampradaya Pathashala</h2>
+          <p class="zoom-hero-subtitle">Live Participant Monitoring, Mic/Chat Logging & Anti-Duplication Board</p>
+          
+          <div class="zoom-session-tag">
+            <span>Active Session ID: <strong id="zoomSessionIdDisplay" class="font-mono">ZoomSession-2026-08-17</strong></span>
+          </div>
+        </div>
+
+        <div class="zoom-hero-actions">
+          <button class="btn-secondary-outline btn-sm" id="openEditZoomLinkModalBtn">
+            ⚙️ Change Zoom Link
+          </button>
+          <button class="btn-primary-sacred btn-sm" id="copyZoomChatInviteBtn">
+            📋 Copy Zoom Chat Invite
+          </button>
+          <button class="btn-secondary-outline btn-sm" id="exportOriginal19ColExcelBtn">
+            📥 Download Updated Excel (19 Cols)
+          </button>
+        </div>
+      </div>
+
+      <!-- Host Live Session Broadcast Switch Bar -->
+      <div class="host-live-broadcast-card">
+        <div class="broadcast-left">
+          <div class="broadcast-status-badge" id="hostBroadcastBadge">
+            <span class="status-dot-off" id="hostStatusDot">⚪</span>
+            <span id="hostStatusText">SESSION IS OFFLINE</span>
+          </div>
+          <div class="broadcast-text-info">
+            <h4 id="hostBroadcastTitle">Chanters See: Session Not Started Yet</h4>
+            <p id="hostBroadcastDesc">Toggle ON when you start the Zoom meeting so all 53 chanters can join.</p>
+          </div>
+        </div>
+        <div class="broadcast-toggle-action">
+          <label class="switch switch-lg">
+            <input type="checkbox" id="hostZoomLiveToggle">
+            <span class="slider round"></span>
+          </label>
+          <strong class="broadcast-toggle-label" id="hostToggleStateText">GO LIVE NOW</strong>
+        </div>
+      </div>
+
+      <!-- Host Selects Today's Active Group Parayana Topic -->
+      <div class="host-topic-selector-card">
+        <div class="topic-selector-header">
+          <div>
+            <span class="topic-control-badge">🎯 HOST TOPIC CONTROLLER</span>
+            <h4 style="margin: 0.3rem 0; color: #FFF;">Select Active Group Topic for Today's Zoom Session</h4>
+            <p style="color: var(--text-muted); font-size: 0.8rem; margin: 0;">Whichever topic you select here will become the active chanting text and log for all 53 chanters.</p>
+          </div>
+          <span class="active-topic-chip" id="hostActiveTopicChip">Active: Saturday 1 - Karthika Masam</span>
+        </div>
+
+        <div class="host-topics-grid" id="hostTopicsGrid">
+          <button type="button" class="host-topic-btn active" data-topic="karthika-masam">
+            <span class="topic-btn-icon">🪔</span>
+            <div class="topic-btn-info">
+              <strong>Saturday 1 (8:00–8:30 PM)</strong>
+              <span>10 Shiva–Vishnu Stotras (Karthika)</span>
+            </div>
+            <span class="active-check">✓</span>
+          </button>
+
+          <button type="button" class="host-topic-btn" data-topic="vishnu-sahasranamam">
+            <span class="topic-btn-icon">📜</span>
+            <div class="topic-btn-info">
+              <strong>Saturday 2 (8:30–9:00 PM)</strong>
+              <span>Sri Vishnu Sahasranama Stotram</span>
+            </div>
+            <span class="active-check">✓</span>
+          </button>
+
+          <button type="button" class="host-topic-btn" data-topic="devi-navaratri">
+            <span class="topic-btn-icon">🌺</span>
+            <div class="topic-btn-info">
+              <strong>Sunday 1 (8:00–8:30 PM)</strong>
+              <span>9 Devi Stotras (Navaratri Parayanam)</span>
+            </div>
+            <span class="active-check">✓</span>
+          </button>
+
+          <button type="button" class="host-topic-btn" data-topic="lalitha-sahasranamam">
+            <span class="topic-btn-icon">🌸</span>
+            <div class="topic-btn-info">
+              <strong>Sunday 2 (8:30–9:00 PM)</strong>
+              <span>Sri Lalitha Sahasranama Stotram</span>
+            </div>
+            <span class="active-check">✓</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Live Participant Status & Quick Log Board -->
+      <div class="zoom-board-container">
+        
+        <!-- 1-Click Mass Chants Logger Bar for Host -->
+        <div class="host-mass-log-bar">
+          <div class="mass-log-left">
+            <span class="mass-log-icon">⚡</span>
+            <div>
+              <strong style="color: #FFF; font-size: 1rem;">1-Click Log Chants for Session Attendees</strong>
+              <p style="color: var(--text-muted); font-size: 0.78rem; margin: 0;">Automatically credit completed chants to all attending chanters for today's active topic.</p>
+            </div>
+          </div>
+
+          <div class="mass-log-controls">
+            <div class="count-input-wrap">
+              <label for="hostBatchCountInput" style="font-size: 0.75rem; color: var(--gold-light); font-weight: 700;">Recitations:</label>
+              <input type="number" id="hostBatchCountInput" class="form-control font-mono" value="1" min="1" max="10000" style="width: 75px; text-align: center;">
+            </div>
+            
+            <div class="quick-preset-btns" id="batchPresetBtns">
+              <button type="button" class="btn-preset-count active" data-count="1">+1 Parayana</button>
+              <button type="button" class="btn-preset-count" data-count="10">+10 Stotras</button>
+              <button type="button" class="btn-preset-count" data-count="25">+25</button>
+              <button type="button" class="btn-preset-count" data-count="50">+50</button>
+              <button type="button" class="btn-preset-count" data-count="108">+108</button>
+            </div>
+
+            <button type="button" class="btn-primary-sacred btn-mass-credit" id="execute1ClickBatchLogBtn">
+              ⚡ 1-Click Log Chants for Attendees ➔
+            </button>
+          </div>
+        </div>
+
+        <div class="zoom-board-header">
+          <div class="board-title-group">
+            <h3>👥 Live Chanter Attendance & Status</h3>
+            <div class="board-badges">
+              <span class="status-badge-green" id="zoomSubmittedCountBadge">0 Logged</span>
+              <span class="status-badge-yellow" id="zoomPendingCountBadge">53 Pending</span>
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.5rem; align-items: center;">
+            <button type="button" class="btn-secondary-outline btn-sm" id="toggleSelectAllChantersBtn">✓ Select All (53)</button>
+            <input type="text" id="searchZoomParticipantsInput" class="form-control form-control-sm" placeholder="Search chanter or gotra..." style="max-width: 200px;">
+          </div>
+        </div>
+
+        <!-- Chanters Grid -->
+        <div class="zoom-participants-grid" id="zoomParticipantsGrid">
+          <!-- Injected dynamically by zoom_session.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- 5. SCRIPTURES & PARAYANA LIBRARY VIEW -->
+    <!-- ============================================== -->
+    <section class="app-view" id="scripturesView" style="display: none;">
+      <div class="view-header">
+        <div>
+          <h2 class="view-title">The 5 Sacred Chanting Sections</h2>
+          <p class="view-subtitle">Pledge Goal = Minimum 1,000 per section for Event Purnahuti Sankalpam.</p>
+        </div>
+        <button class="btn-primary-sacred btn-sm" id="createNewScriptureBtn" style="display: none;">+ Create Custom Parayana (Host)</button>
+      </div>
+
+      <div class="scriptures-grid" id="scripturesGrid">
+        <!-- Injected dynamically by scriptures.js -->
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- 6. COLLECTIVE MAHA-YAJNA & BATCH LEADERBOARD -->
+    <!-- ============================================== -->
+    <section class="app-view" id="cohortView" style="display: none;">
+      
+      <!-- Collective Maha Yajna Banner -->
+      <div class="maha-yajna-hero">
+        <div class="yajna-fire-icon">🔥</div>
+        <div class="yajna-details">
+          <span class="yajna-badge">RAJA RAJESHWARI SAMPRADAYA PATHASHALA</span>
+          <h2 class="yajna-title" id="yajnaTitle">Sahasra Parayana Yagnam (40,176+ Total Pledges)</h2>
+          <p class="yajna-desc">PLEDGE GOAL = MINIMUM 1000 PER EACH SECTION. All 53 chanters contributing to the Event Purnahuti Sankalpam.</p>
+          
+          <div class="yajna-counter-row">
+            <div class="yajna-live-count">
+              <span class="counter-digits" id="collectiveCountDisplay">681</span>
+              <span class="counter-caption">Total Recitations Completed</span>
+            </div>
+            <div class="yajna-target-count">
+              <span class="target-digits">/ 40,176 Pledged</span>
+              <span class="target-caption">Collective Purnahuti Goal</span>
+            </div>
+          </div>
+
+          <div class="yajna-progress-bar">
+            <div class="yajna-progress-fill" id="collectiveProgressFill" style="width: 2%;"></div>
+          </div>
+          <div class="yajna-meta-info">
+            <span id="yajnaStudentsActiveCount">👥 53 Enrolled Chanters Participating</span>
+            <span id="yajnaCompletionEta">🎯 39,495 Chants Remaining to Complete Pledges</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Student Cohort & Batch Leaderboard -->
+      <div class="cohort-section-grid">
+        
+        <div class="leaderboard-card">
+          <div class="card-header-flex">
+            <h3 class="card-heading">🏆 Chanter Progress & Gotra Leaderboard</h3>
+            <div style="display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap;">
+              <div class="filter-pills">
+                <button class="pill-btn active" data-filter="all">👤 Individual Chanters</button>
+                <button class="pill-btn" data-filter="gotra">🕉️ Gotra-wise Totals</button>
+              </div>
+              <button type="button" class="btn-primary-sacred btn-sm" id="syncLeaderboardGoogleSheetBtn" title="Sync live rows and new students from Google Sheet" style="padding: 0.35rem 0.8rem; font-size: 0.78rem;">
+                🔄 Live Sync Google Sheet
+              </button>
+            </div>
+          </div>
+
+          <div class="leaderboard-table-wrap">
+            <table class="leaderboard-table">
+              <thead>
+                <tr>
+                  <th>Rank</th>
+                  <th>Chanter & Gotra</th>
+                  <th>S.No</th>
+                  <th>Completed</th>
+                  <th>Pledged</th>
+                  <th>Remaining</th>
+                </tr>
+              </thead>
+              <tbody id="leaderboardTableBody">
+                <!-- Injected dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="batch-insights-panel">
+          <div class="stats-card-sacred">
+            <h3 class="card-title">📜 5 Sacred Sectional Totals</h3>
+            <div class="batch-list" id="batchParticipationList">
+              <!-- Injected dynamically -->
+            </div>
+          </div>
+
+          <div class="daily-shloka-card">
+            <div class="quote-symbol">❝</div>
+            <div class="quote-text" id="dailyInspirationText">
+              "गायत्री वेदजननी गायत्री पापनाशिनी।<br>
+              गायत्र्यास्तु परं नास्ति दिवि चेह च पावनम्॥"
+            </div>
+            <div class="quote-source">— Sri Raja Rajeshwari Sampradaya Pathashala</div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ============================================== -->
+    <!-- 7. STUDENT PARAYANA CERTIFICATE VIEW -->
+    <!-- ============================================== -->
+    <section class="app-view" id="certificateView" style="display: none;">
+      <div class="view-header">
+        <div>
+          <h2 class="view-title">Purnahuti Sankalpam Prashamsa Patram</h2>
+          <p class="view-subtitle">Official certificate of recitation presented by Raja Rajeshwari Sampradaya Pathashala.</p>
+        </div>
+        <div class="cert-actions-top">
+          <button class="btn-primary-sacred" id="printCertificateBtn">🖨️ Print / Save as PDF</button>
+          <button class="btn-secondary-outline" id="downloadCertificatePngBtn">📥 Download Certificate (PNG)</button>
+        </div>
+      </div>
+
+      <!-- Printable Certificate Container -->
+      <div class="certificate-wrapper" id="certificatePrintable">
+        <div class="certificate-border-outer">
+          <div class="certificate-border-inner">
+            
+            <div class="cert-header">
+              <div class="cert-logo-container">
+                <img src="logo.png" alt="Sri Raja Rajeshwari Pathasala" class="cert-logo-header-img">
+              </div>
+              <h2 class="cert-main-title">RAJA RAJESHWARI SAMPRADAYA PATHASHALA</h2>
+              <h3 class="cert-hindi-title">श्री राजराजेश्वरी सम्प्रदाय पाठशाला • सहस्र पारायण यज्ञम्</h3>
+              <p class="cert-subtitle">Certificate of Sacred Scripture Recitation & Purnahuti Sankalpam</p>
+            </div>
+
+            <div class="cert-body">
+              <p class="cert-proclamation">This is proudly presented in blessed recognition of Chanter</p>
+              <div class="cert-student-name" id="certStudentName">Siva Pochimcherla</div>
+              
+              <div class="cert-student-meta">
+                <span><strong id="certStudentInstitution">Gotra: Koundinyasa</strong></span>
+                <span>•</span>
+                <span>ID: <strong id="certStudentRoll">RR-STU-001</strong></span>
+                <span>•</span>
+                <span><strong id="certStudentBatch">Sahasra Parayana Yagnam 2026</strong></span>
+              </div>
+
+              <p class="cert-statement">
+                for dedicated home chanting across the 5 Sacred Chanting Sections
+              </p>
+
+              <div class="cert-achievement-box">
+                <div class="achievement-title" id="certScriptureName">Personal Shloka Gayatri, Karthika, Vishnu & Lalitha Sahasranama</div>
+                <div class="achievement-counts">
+                  <span id="certTotalCounts">1,008 Total Recitations Completed</span> • <span id="certTotalMalas">9 Full Malas</span>
+                </div>
+              </div>
+
+              <div class="cert-shloka-quote">
+                "गायत्री वेदजननी गायत्री पापनाशिनी। गायत्र्यास्तु परं नास्ति दिवि चेह च पावनम्॥"
+              </div>
+            </div>
+
+            <div class="cert-footer">
+              <div class="cert-sign-col">
+                <div class="sign-line"></div>
+                <span class="sign-title">Event Coordinator</span>
+              </div>
+              <div class="cert-seal-col">
+                <div class="cert-gold-seal">
+                  <div class="seal-inner">
+                    <span>PURNAHUTI</span>
+                    <span>⭐</span>
+                    <span>SANKALPAM</span>
+                  </div>
+                </div>
+                <span class="cert-date-text" id="certIssuedDate">Issued: August 17, 2026</span>
+              </div>
+              <div class="cert-sign-col">
+                <div class="sign-line"></div>
+                <span class="sign-title">Head Acharya / Trustee</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================== -->
+  <!-- MODAL: HOST QUICK LOG FOR OVER-THE-MIC SUBMISSIONS -->
+  <!-- ============================================== -->
+  <div class="modal-overlay" id="hostQuickLogModal" style="display: none;">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-icon">🎙️</span>
+          <div>
+            <h3 class="modal-title">Log Chants for Participant</h3>
+            <p class="modal-subtitle">Fast entry for Zoom mic or chat submissions.</p>
+          </div>
+        </div>
+        <button class="modal-close-btn" id="closeHostLogModalBtn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="chanter-mini-banner">
+          <strong id="hostModalChanterName" style="font-size: 1.1rem; color: var(--gold-light);">Siva Pochimcherla</strong>
+          <div id="hostModalChanterGotra" style="font-size: 0.8rem; color: var(--text-muted);">Gotra: Koundinyasa</div>
+          <input type="hidden" id="hostModalChanterId">
+        </div>
+
+        <div class="form-group" style="margin-top: 1rem;">
+          <label for="hostModalTopicSelect">Select Chanting Topic *</label>
+          <select id="hostModalTopicSelect" class="form-control">
+            <option value="gayatri-japam">Personal Shloka Gayatri Japam</option>
+            <option value="karthika-masam">Saturday 1 - Karthika Masam Stotras</option>
+            <option value="vishnu-sahasranamam">Saturday 2 - Vishnu Sahasranamam</option>
+            <option value="devi-navaratri">Sunday 1 - Devi Navaratri Stotras</option>
+            <option value="lalitha-sahasranamam">Sunday 2 - Lalitha Sahasra Namam</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="hostModalCountInput">Chants Completed Today *</label>
+          <input type="number" id="hostModalCountInput" class="form-control font-mono" min="1" max="10000" placeholder="e.g. 10 or 108">
+          <div class="preset-goal-chips" style="margin-top: 0.5rem;">
+            <button type="button" class="chip-btn" onclick="document.getElementById('hostModalCountInput').value=1">+1</button>
+            <button type="button" class="chip-btn" onclick="document.getElementById('hostModalCountInput').value=10">+10</button>
+            <button type="button" class="chip-btn" onclick="document.getElementById('hostModalCountInput').value=25">+25</button>
+            <button type="button" class="chip-btn" onclick="document.getElementById('hostModalCountInput').value=108">+108 (1 Mala)</button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-secondary-outline" id="cancelHostLogBtn">Cancel</button>
+        <button class="btn-primary-sacred" id="saveHostLogBtn">Save & Log to Master</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================== -->
+  <!-- MODAL: 53 CHANTERS ROSTER & EXCEL MANAGER -->
+  <!-- ============================================== -->
+  <div class="modal-overlay" id="rosterModal" style="display: none;">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-icon">📋</span>
+          <div>
+            <h3 class="modal-title">Raja Rajeshwari Pathashala - 53 Chanters Roster</h3>
+            <p class="modal-subtitle">Manage chanters, gotras, phone numbers, and download updated spreadsheets.</p>
+          </div>
+        </div>
+        <button class="modal-close-btn" id="closeRosterModalBtn">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        
+        <!-- Google Sheets Live Link & Synchronization Card -->
+        <div class="google-sheets-sync-card">
+          <div class="sheets-card-header">
+            <span class="sheets-icon">📊</span>
+            <div>
+              <strong style="color: #FFF; font-size: 0.95rem;">Link & Sync Live Google Sheet / Form Responses</strong>
+              <p style="color: var(--text-muted); font-size: 0.78rem; margin: 0;">Connect your Google Sheets link to sync and import all registered students in 1-click.</p>
+            </div>
+          </div>
+          <div class="sheets-input-row">
+            <input type="url" id="googleSheetSyncUrlInput" class="form-control font-mono" value="https://docs.google.com/spreadsheets/d/e/2PACX-1vQsd8mmwU1nMWPpcyXVKJetrumUCErky72x9QivMcwvNba2Xpuakr8EJ2BAoJOcpNMDKZKLdVPrtx0R/pub?output=csv">
+            <button type="button" class="btn-primary-sacred btn-sm" id="syncGoogleSheetBtn">🔄 Sync from Google Sheet</button>
+          </div>
+          <div class="sheets-sub-actions">
+            <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQsd8mmwU1nMWPpcyXVKJetrumUCErky72x9QivMcwvNba2Xpuakr8EJ2BAoJOcpNMDKZKLdVPrtx0R/pubhtml" target="_blank" rel="noopener" class="btn-link" id="openGoogleSheetLinkBtn">🔗 Open Live Google Sheet ↗</a>
+            <button type="button" class="btn-secondary-outline btn-sm" id="openManualAddStudentBtn">➕ Add Chanter Manually</button>
+          </div>
+        </div>
+
+        <div class="roster-upload-zone" id="rosterDropZone">
+          <input type="file" id="rosterFileInput" accept=".csv,.tsv,.txt" style="display: none;">
+          <div class="upload-icon">📁</div>
+          <h4>Drag & Drop updated Excel / CSV spreadsheet here</h4>
+          <p>or <button type="button" class="btn-link" id="browseFileBtn">Browse File</button></p>
+        </div>
+
+        <div class="roster-actions-row">
+          <button class="btn-secondary-outline btn-sm" id="downloadSampleCsvBtn">📥 Download Current 53 Chanters CSV</button>
+          <button class="btn-secondary-outline btn-sm" id="resetDemoRosterBtn">🔄 Reset to Official 53 Chanters Sheet</button>
+        </div>
+
+        <div class="enrolled-students-section">
+          <div class="section-title-row">
+            <h4>Enrolled Chanters (<span id="rosterCountBadge">53</span>)</h4>
+            <input type="text" id="searchRosterInput" class="form-control form-control-sm" placeholder="Search name, phone, gotra..." style="max-width: 250px;">
+          </div>
+
+          <div class="roster-table-scroll">
+            <table class="roster-table">
+              <thead>
+                <tr>
+                  <th>Roll No</th>
+                  <th>Chanter Name & Gotra</th>
+                  <th>WhatsApp Phone</th>
+                  <th>Email</th>
+                  <th>Total Completed</th>
+                  <th>Pathashala</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="rosterTableBody">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+      
+      <div class="modal-footer">
+        <button class="btn-primary-sacred" id="saveRosterCloseBtn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: GOAL SETTING -->
+  <div class="modal-overlay" id="goalModal" style="display: none;">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title">🎯 Edit Individual Pledge Count</h3>
+        <button class="modal-close-btn" id="closeGoalModalBtn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label for="targetCountInput">Target Recitation Pledge</label>
+          <input type="number" id="targetCountInput" class="form-control font-mono" min="1" max="1000000" value="1000">
+          <div class="preset-goal-chips">
+            <button class="chip-btn" data-goal="21">21 Counts</button>
+            <button class="chip-btn" data-goal="51">51 Counts</button>
+            <button class="chip-btn" data-goal="108">108 Counts</button>
+            <button class="chip-btn" data-goal="1001">1,001 Counts</button>
+            <button class="chip-btn" data-goal="5558">5,558 Counts</button>
+            <button class="chip-btn" data-goal="6480">6,480 Counts</button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-secondary-outline" id="cancelGoalBtn">Cancel</button>
+        <button class="btn-primary-sacred" id="saveGoalBtn">Save Pledge</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================== -->
+  <!-- MODAL: HOST / ADMIN PIN UNLOCK -->
+  <!-- ============================================== -->
+  <div class="modal-overlay" id="hostPinUnlockModal" style="display: none;">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-icon">👑</span>
+          <div>
+            <h3 class="modal-title">Host / Admin Authentication</h3>
+            <p class="modal-subtitle">Enter coordinator security PIN to unlock the Host Command Center.</p>
+          </div>
+        </div>
+        <button class="modal-close-btn" id="closeHostPinModalBtn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label for="hostPinInput">Master Host / Admin PIN</label>
+          <input type="password" id="hostPinInput" class="form-control font-mono text-center" placeholder="• • • •" maxlength="8" autocomplete="current-password">
+          <small class="field-hint">Coordinator Master PIN: <strong>108</strong></small>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-secondary-outline" id="cancelHostPinBtn">Cancel</button>
+        <button class="btn-primary-sacred" id="submitHostPinBtn">Unlock Host Mode 👑</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================== -->
+  <!-- MODAL: CHANGE ZOOM MEETING LINK & TIMINGS -->
+  <!-- ============================================== -->
+  <div class="modal-overlay" id="zoomLinkEditorModal" style="display: none;">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-icon">📹</span>
+          <div>
+            <h3 class="modal-title">Configure Live Zoom Meeting</h3>
+            <p class="modal-subtitle">Update the Zoom link, Meeting ID, and timings for all students.</p>
+          </div>
+        </div>
+        <button class="modal-close-btn" id="closeZoomLinkModalBtn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label for="zoomMeetingUrlInput">Zoom Meeting URL *</label>
+          <input type="url" id="zoomMeetingUrlInput" class="form-control font-mono" placeholder="https://zoom.us/j/84210810810?pwd=..." required>
+          <small class="field-hint">This link will open when students click "Join Zoom".</small>
+        </div>
+
+        <div class="form-group">
+          <label for="zoomMeetingIdInput">Meeting ID</label>
+          <input type="text" id="zoomMeetingIdInput" class="form-control font-mono" placeholder="842 1081 0810">
+        </div>
+
+        <div class="form-group">
+          <label for="zoomPasscodeInput">Passcode / Password</label>
+          <input type="text" id="zoomPasscodeInput" class="form-control font-mono" placeholder="YAGNAM or 108108">
+        </div>
+
+        <div class="form-group">
+          <label for="zoomScheduleInput">Schedule / Timings Note</label>
+          <input type="text" id="zoomScheduleInput" class="form-control" placeholder="Saturdays & Sundays 7:00 AM IST">
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-secondary-outline" id="cancelZoomLinkBtn">Cancel</button>
+        <button class="btn-primary-sacred" id="saveZoomLinkBtn">Save & Broadcast Link</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================== -->
+  <!-- MODAL: HOST SCRIPTURE & STOTRAM EDITOR -->
+  <!-- ============================================== -->
+  <div class="modal-overlay" id="scriptureEditorModal" style="display: none;">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-icon">✏️</span>
+          <div>
+            <h3 class="modal-title">Host Scripture & Stotram Editor</h3>
+            <p class="modal-subtitle">Edit Sanskrit verses, transliteration, meanings, and chanting details.</p>
+          </div>
+        </div>
+        <button class="modal-close-btn" id="closeScriptureEditorModalBtn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="editScriptureIdInput">
+        
+        <div class="form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+          <div class="form-group">
+            <label for="editScriptureTitleInput">Scripture Title *</label>
+            <input type="text" id="editScriptureTitleInput" class="form-control" placeholder="e.g. Personal Shloka Gayatri Japam" required>
+          </div>
+          <div class="form-group">
+            <label for="editScriptureHindiInput">Devanagari / Sanskrit Title</label>
+            <input type="text" id="editScriptureHindiInput" class="form-control font-devanagari" placeholder="e.g. श्री विष्णु सहस्रनाम स्तोत्रम्">
+          </div>
+        </div>
+
+        <div class="form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+          <div class="form-group">
+            <label for="editScriptureScheduleInput">Category / Time Slot</label>
+            <input type="text" id="editScriptureScheduleInput" class="form-control" placeholder="e.g. Saturday 1 (8:00–8:30 PM)">
+          </div>
+          <div class="form-group">
+            <label for="editScriptureDescInput">Short Summary / Significance</label>
+            <input type="text" id="editScriptureDescInput" class="form-control" placeholder="e.g. 1,008 Divine Names revealed by Bhishma Pitamaha">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="editScriptureSanskritInput">Sanskrit Verses / Shloka Text *</label>
+          <textarea id="editScriptureSanskritInput" class="form-control font-devanagari" rows="4" placeholder="Enter Sanskrit Shlokas in Devanagari script..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="editScriptureTranslitInput">English IAST Transliteration</label>
+          <textarea id="editScriptureTranslitInput" class="form-control font-mono" rows="3" placeholder="Enter transliterated text with diacritics..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="editScriptureMeaningInput">Spiritual Meaning & Phala</label>
+          <textarea id="editScriptureMeaningInput" class="form-control" rows="3" placeholder="Enter verse translation and auspicious meaning..."></textarea>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-secondary-outline" id="cancelScriptureEditorBtn">Cancel</button>
+        <button class="btn-primary-sacred" id="saveScriptureEditorBtn">Save & Broadcast Changes 🕉️</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================== -->
+  <!-- MODAL: NEW CHANTER SELF-REGISTRATION / ENROLLMENT -->
+  <!-- ============================================== -->
+  <div class="modal-overlay" id="newStudentModal" style="display: none;">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-icon">🕉️</span>
+          <div>
+            <h3 class="modal-title">New Chanter Enrollment</h3>
+            <p class="modal-subtitle">Register your details to join Raja Rajeshwari Sahasra Parayana Yagnam.</p>
+          </div>
+        </div>
+        <button class="modal-close-btn" id="closeNewStudentModalBtn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="newStudentEnrollForm">
+          <div class="form-group">
+            <label for="newStudentName">Full Name (Chanter Name) *</label>
+            <input type="text" id="newStudentName" class="form-control" placeholder="e.g. Radha Sundaram" required>
+          </div>
+
+          <div class="form-group">
+            <label for="newStudentMobile">10-Digit WhatsApp Mobile Number *</label>
+            <input type="tel" id="newStudentMobile" class="form-control font-mono" placeholder="e.g. 9876543210" pattern="[0-9]{10}" maxlength="10" required>
+            <small class="field-hint">You will use this number to sign in to the portal.</small>
+          </div>
+
+          <div class="form-group">
+            <label for="newStudentGotra">Gotram *</label>
+            <input type="text" id="newStudentGotra" class="form-control" placeholder="e.g. Kashyapa, Bharadwaja, Harita, etc." required>
+          </div>
+
+          <div class="form-group">
+            <label for="newStudentEmail">Email Address (Optional)</label>
+            <input type="email" id="newStudentEmail" class="form-control" placeholder="e.g. radha.sundaram@gmail.com">
+          </div>
+
+          <div class="form-group">
+            <label for="newStudentGayatriPledge">Personal Gayatri Japam Pledge Goal</label>
+            <input type="number" id="newStudentGayatriPledge" class="form-control font-mono" value="1000" min="108" step="108">
+            <small class="field-hint">Purnahuti Goal: At least 1,000 offerings.</small>
+          </div>
+
+          <div class="modal-footer" style="padding-left: 0; padding-right: 0; margin-bottom: 0;">
+            <button type="button" class="btn-secondary-outline" id="cancelNewStudentBtn">Cancel</button>
+            <button type="submit" class="btn-primary-sacred" id="submitNewStudentBtn">Complete Registration & Enter 🕉️</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Zen Mode Floating Bar -->
+  <div class="zen-floating-bar" id="zenFloatingBar" style="display: none;">
+    <span class="zen-student-tag" id="zenStudentTag">Chanting in Deep Meditation</span>
+    <button class="btn-zen-exit" id="exitZenModeBtn">✕ Exit Zen Mode</button>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Application Modular Scripts -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
