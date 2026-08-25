@@ -1,0 +1,22 @@
+# Dependencies & OS Files
+.DS_Store
+Thumbs.db
+*.log
+
+# Scratch & Temporary Scripts
+*.pyc
+__pycache__/
+apply_*.py
+check_*.py
+clean_*.py
+deep_*.py
+find_*.py
+fix_*.py
+generate_*.py
+package_*.py
+parse_*.py
+test_*.py
+validate_*.py
+
+# Release Archives (Optional)
+# sahasra-parayana-yagnam-release.zip
